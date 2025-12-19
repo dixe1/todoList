@@ -55,17 +55,19 @@ git clone https://github.com/dixe1/ToDoList
 cd ToDoList
 ```
 
-### For Visual Studio 2022:
+### 2. Build Project
+
+#### For Visual Studio 2022:
 ```bash
 cmake -G "Visual Studio 17 2022" -A x64 . -B build
 ```
 
-### For Visual Studio 2019:
+#### For Visual Studio 2019:
 ```bash
 cmake -G "Visual Studio 16 2019" -A x64 . -B build
 ```
 
-### For Linux / macOS (Unix Makefiles):
+#### For Linux / macOS (Unix Makefiles):
 ```bash
 cmake -G "Unix Makefiles" -B build
 cmake --build build
