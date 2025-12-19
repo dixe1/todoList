@@ -46,3 +46,27 @@ This project uses the following libraries:
 - CMake 3.25 or newer
 - C++17 compiler
 - Windows 10/11
+
+## Build
+
+### 1. Clone the repository
+```bash
+git clone https://github.com/dixe1/ToDoList
+cd ToDoList
+```
+
+### For Visual Studio 2022:
+```bash
+cmake -G "Visual Studio 17 2022" -A x64 . -B build
+```
+
+### For Visual Studio 2019:
+```bash
+cmake -G "Visual Studio 16 2019" -A x64 . -B build
+```
+
+### For Linux / macOS (Unix Makefiles):
+```bash
+cmake -G "Unix Makefiles" -B build
+cmake --build build
+```
